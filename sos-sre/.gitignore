@@ -1,0 +1,10 @@
+*~
+*.pyc
+__pycache__/
+*.sw*
+.DS_Store
+build/
+dist/
+*.egg-info/
+venv/
+.coverage
